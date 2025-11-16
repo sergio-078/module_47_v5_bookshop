@@ -1,0 +1,268 @@
+.slider-section {
+  margin-top: $header-height;
+  background: $background-color;
+  width: 1440px;
+
+  &__container {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+    width: 1440px;
+    margin: 0 auto;
+    align-items: start;
+  }
+}
+
+.slider {
+  position: absolute;
+  overflow: hidden;
+  height: 732px;
+  width: 1120px;
+  width: 1120;
+  top: 116px;
+  left: 160px;
+  opacity: 1;
+
+  &__track {
+    display: flex;
+    transition: transform 0.5s ease;
+    height: 100%;
+    width: 100%;
+  }
+
+  &__slide {
+    min-width: 100%;
+    height: 702px;
+    flex-shrink: 0;
+
+    &__image {
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+    display: block;
+    }
+
+    // Слайд 1
+    &:nth-child(1) {
+      background-image: url('../assets/images/2_slide_1.png');
+    }
+
+    // Слайд 2
+    &:nth-child(2) {
+      background-image: url('../assets/images/2_slide_2.png');
+    }
+
+    // Слайд 3
+    &:nth-child(3) {
+      background-image: url('../assets/images/2_slide_3.png');
+    }
+  }
+
+  &__dots {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    top: 702px;
+    transform: translateX(-50%);
+    width: 56px;
+    height: 12px;
+    opacity: 1;
+    margin: 17px auto 0px;
+    z-index: 1005;
+  }
+
+  &__dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.5);
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    z-index: 1007;
+    background: rgba(239, 238, 246, 1);
+
+    &--active {
+      background: rgba(158, 152, 220, 1);
+      transform: scale(1.2);
+    }
+
+    &:hover {
+      background: rgba(239, 238, 246, 1);
+      transform: scale(1.1);
+    }
+  }
+}
+
+.promo-blocks {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  height: 100%;
+}
+
+.promo-block {
+  display: block;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  overflow: hidden;
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+    &__2 {
+    left: -16px;
+    }
+
+  // Промо-блок 1
+  &:nth-child(1) {
+    position: absolute;
+    width: 149px;
+    height: 204px;
+    top: 195px;
+    left: 1217px;
+    background-image: url('../assets/images/2_promo_1.png');
+  }
+
+  // Промо-блок 2
+  &:nth-child(2) {
+    position: absolute;
+    width: 137px;
+    height: 273px;
+    top: 475px;
+    left: 1303px;
+    background-image: url('../assets/images/2_promo_2.png');
+  }
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  }
+}
+
+@include responsive(tablet) {
+  .slider-section {
+    width: 1024px;
+    overflow: visible;
+
+    &__container {
+      width: 100%;
+    }    
+  }
+
+  .slider {
+    width: 840px;
+    height: 527px;
+    top: 60px;
+    left: 20px;
+    // overflow: visible;
+
+    &__track {
+      width: 100%;
+      height: 100%;
+      overflow: visible;
+    }
+
+    &__slide {
+      width: 100%;
+      height: 100%;
+      overflow: visible;
+
+      &__image {    
+        width: 80%;
+        height: 80%;
+        object-fit: contain;
+        display: block;
+      }
+    }    
+  }
+
+  .promo-blocks {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    height: 100%;
+  }
+
+  .promo-block {
+    // Промо-блок 1
+    &:nth-child(1) {
+      top: 135px;
+      left: 800px;
+    }
+
+    // Промо-блок 2
+    &:nth-child(2) {
+      top: 350px;
+      left: 890px;
+    }
+  }
+}
+
+@include responsive(mobile) {
+  .slider-section {
+    width: 768px;
+    overflow: visible;
+
+    &__container {
+      width: 100%;
+    }    
+  }
+
+  .slider {
+    width: 560px;
+    height: 351px;
+    top: 60px;
+    left: 135px;
+    // overflow: visible;
+
+    &__track {
+      width: 100%;
+      height: 100%;
+      overflow: visible;
+    }
+
+    &__slide {
+      width: 100%;
+      height: 100%;
+      overflow: visible;
+
+      &__image {    
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        display: block;
+      }
+    }    
+  }
+
+  .promo-blocks {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    height: 100%;
+  }
+
+  .promo-block {
+    // Промо-блок 1
+    &:nth-child(1) {
+      top: 95px;
+      left: 660px;
+      width: 97px;
+      height: 164px;
+    }
+
+    // Промо-блок 2
+    &:nth-child(2) {
+      top: 250px;
+      left: 700px;
+      width: 77px;
+      height: 183px;
+    }
+  }
+}

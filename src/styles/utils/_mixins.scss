@@ -1,0 +1,38 @@
+@mixin responsive($breakpoint) {
+  @if $breakpoint == mobile {
+    @media (max-width: #{$breakpoint-mobile}) {
+      .header {
+        width: 768px !important;
+        height: 60px !important;
+      }
+      @content;
+    }
+  }
+  @if $breakpoint == tablet {
+    @media (max-width: #{$breakpoint-tablet}) {
+      .header {
+        width: 1024px !important;
+        height: 60px !important;
+      }
+      
+      .page {
+        width: 1024px !important;
+      }
+
+      @content;
+    }
+  }
+}
+
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin text-ellipsis($lines: 1) {
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: $lines;
+  -webkit-box-orient: vertical;
+}

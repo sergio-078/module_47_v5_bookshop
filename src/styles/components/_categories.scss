@@ -1,0 +1,236 @@
+.books-section {
+  width: 1440px;
+  margin: 0 auto;
+}
+
+.books-section__container {
+  display: grid;
+  width: 1440px;
+  margin: 0 auto;
+}
+
+.categories {
+  &__title {
+    font-family: $font-family-heading;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    color: $text-primary;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+
+  &__list {
+    position: absolute;
+    top: 952px;
+    list-style: none;
+    margin-top: -60px;
+    margin-left: -39px;
+    padding: 40px;
+    width: 416px;
+    height: 710px;
+    background: $aside-color;
+    opacity: 1;
+    z-index: 1010;
+  }
+
+  &__item {
+    position: relative;
+  }
+
+  &__button {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    text-align: left;
+    padding: 15px 0px 11px 160px;
+    background: $aside-color;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 12px;
+    font-family: $font-family-heading;
+    font-weight: 500;
+    color: $text-secondary;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-transform: capitalize;
+    border: none;
+    border-radius: 0;
+    position: relative;
+
+    &:hover {
+      color: $primary-color;
+      font-weight: bold;
+    }
+  }
+
+  &__item--active {
+    &::before {
+        content: "•";
+        position: absolute;
+        left: 138px;
+        top: 50%;
+        transform: translateY(-50%);
+        font-size: 24px;
+        font-weight: 900;
+        color: $point-color;
+        z-index: 1012;
+      }
+
+      .categories__button {
+        display: flex;
+        align-items: center;
+        width: 100%;
+        text-align: left;
+        padding: 13px 0px 11px 160px;
+        background: $aside-color;
+        color: $text-primary;
+        border-color: $accent-color;
+        font-weight: bold;
+        z-index: 1011;
+      }
+  }
+}
+
+.books-content {
+  width: 100%;
+  display: flex;
+  position: absolute;
+  flex-direction: column;
+  align-items: center;
+  margin-left: 88px;
+  top: 790px;
+
+  &__title {
+    font-family: $font-family-heading;
+    font-size: 32px;
+    margin-bottom: 40px;
+    color: $text-primary;
+  }
+}
+
+.books-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 424px);
+  gap: 76px 96px;
+  margin-top: 151px;
+  z-index: 1951;
+}
+
+.load-more {
+  margin: 50px auto 0;
+  padding: 15px 40px;
+  position: relative;
+  justify-content: center;
+  margin-top: 96px;
+  margin-bottom: 74px;
+  width: 176px;
+  height: 45px;
+  border: 1px solid rgba(76, 61, 178, 1);
+  background: transparent;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 8px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+  color: rgba(76, 61, 178, 1);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 2000;
+
+  &:hover {
+    background: $primary-color;
+    opacity: 0.8;
+  }
+
+  &:disabled {
+    background: $text-light;
+    cursor: not-allowed;
+    opacity: 1;
+  }
+}
+
+@include responsive(tablet) {
+  .books-section {
+    width: 1024px;
+  }
+
+  .books-section__container {
+    width: 1024px;
+  }
+
+  .categories {
+
+    &__list {
+      top: 752px;
+      width: 316px;
+    }
+
+    &__button {
+      padding: 15px 0px 11px 90px;
+    }
+
+    &__item--active {
+      &::before {
+        left: 58px;
+      }
+
+      .categories__button {
+        padding: 13px 0px 11px 90px;
+      }
+    }
+  }
+
+  .books-content {
+    margin-left: 108px;
+    top: 590px;
+  }
+
+  .books-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 344px);
+  }  
+}
+
+@include responsive(mobile) {
+  .books-section {
+    width: 768px;
+  }
+
+  .books-section__container {
+    width: 768px;
+  }
+
+  .categories {
+
+    &__list {
+      top: 532px;
+      width: 286px;
+    }
+
+    &__button {
+      padding: 15px 0px 11px 90px;
+    }
+
+    &__item--active {
+      &::before {
+        left: 58px;
+      }
+
+      .categories__button {
+        padding: 13px 0px 11px 90px;
+      }
+    }
+  }
+
+  .books-content {
+    margin-left: 108px;
+    top: 350px;
+  }
+
+  .books-grid {
+    display: grid;
+    grid-template-columns: repeat(1, 424px);
+  }  
+}

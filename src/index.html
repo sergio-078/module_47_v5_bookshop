@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookshop - Home</title>
+</head>
+<body>
+    <div class="page">
+        <!-- Header -->
+        <header class="header">
+            <div class="header__container">
+                <a href="/" class="header__logo">Bookshop</a>
+                
+                <nav class="header__nav">
+                    <ul class="header__nav-list">
+                        <li class="header__nav-item">
+                            <a href="#" class="header__nav-link header__nav-link--active">BOOKS</a>
+                        </li>
+                        <li class="header__nav-item">
+                            <a href="#" class="header__nav-link">AUDIOBOOKS</a>
+                        </li>
+                        <li class="header__nav-item">
+                            <a href="#" class="header__nav-link">STATIONERY & GIFTS</a>
+                        </li>
+                        <li class="header__nav-item">
+                            <a href="#" class="header__nav-link">BLOG</a>
+                        </li>
+                    </ul>
+                </nav>
+
+                <div class="header__actions">
+                    <button class="header__action-btn header__action-btn--auth" aria-label="Account">
+                        <span class="header__action-icon"></span>
+                    </button>
+                    <button class="header__action-btn header__action-btn--search" aria-label="Search">
+                        <span class="header__action-icon"></span>
+                    </button>
+                    <button class="header__action-btn header__action-btn--basket" aria-label="Basket">
+                        <span class="header__action-icon"></span>
+                        <span class="header__basket-badge"></span>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <main class="main">
+            <!-- Slider Section -->
+            <section class="slider-section">
+                <div class="slider-section__container">
+                    <!-- Слайдер -->
+                    <div class="slider">
+                        <div class="slider__track">
+                            <div class="slider__slide slider__slide--active"></div>
+                            <div class="slider__slide"></div>
+                            <div class="slider__slide"></div>
+                        </div>
+                        <div class="slider__dots">
+                            <button class="slider__dot slider__dot--active" aria-label="Go to slide 1"></button>
+                            <button class="slider__dot" aria-label="Go to slide 2"></button>
+                            <button class="slider__dot" aria-label="Go to slide 3"></button>
+                        </div>
+                    </div>
+                    
+                    <!-- Промо-блоки -->
+                    <div class="promo-blocks">
+                        <a href="#" class="promo-block">
+                            <span class="promo-block"></span>
+                        </a>
+                        <a href="#" class="promo-block">
+                            <span class="promo-block"></span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Books Section -->
+            <section class="books-section">
+                <div class="books-section__container">
+                    <aside class="categories">
+                        <h2 class="categories__title"></h2>
+                        <ul class="categories__list">
+                            <li class="categories__item categories__item--active" data-category="Architecture">
+                                <button class="categories__button">Architecture</button>
+                            </li>
+                            <li class="categories__item" data-category="Art">
+                                <button class="categories__button">Art&Fashion</button>
+                            </li>
+                            <li class="categories__item" data-category="Biography&Autobiography">
+                                <button class="categories__button">Biography</button>
+                            </li>
+                            <li class="categories__item" data-category="Business">
+                                <button class="categories__button">Business</button>
+                            </li>
+                            <li class="categories__item" data-category="Crafts&Hobbies">
+                                <button class="categories__button">Crafts&Hobbies</button>
+                            </li>
+                            <li class="categories__item" data-category="Drama">
+                                <button class="categories__button">Drama</button>
+                            </li>
+                            <li class="categories__item" data-category="Fiction">
+                                <button class="categories__button">Fiction</button>
+                            </li>
+                            <li class="categories__item" data-category="Cooking">
+                                <button class="categories__button">Food&Drink</button>
+                            </li>
+                            <li class="categories__item" data-category="Healt&Fitness">
+                                <button class="categories__button">Healt&Wellbeing</button>
+                            </li>
+                            <li class="categories__item" data-category="History">
+                                <button class="categories__button">History&Politics</button>
+                            </li>
+                            <li class="categories__item" data-category="Humor">
+                                <button class="categories__button">Humor</button>
+                            </li>
+                            <li class="categories__item" data-category="Poetry">
+                                <button class="categories__button">Poetry</button>
+                            </li>
+                            <li class="categories__item" data-category="Psychology">
+                                <button class="categories__button">Psychology</button>
+                            </li>
+                            <li class="categories__item" data-category="Science">
+                                <button class="categories__button">Science</button>
+                            </li>
+                            <li class="categories__item" data-category="Technology">
+                                <button class="categories__button">Technology</button>
+                            </li>
+                            <li class="categories__item" data-category="Travel">
+                                <button class="categories__button">Travel&Maps</button>
+                            </li>
+                        </ul>
+                    </aside>
+
+                    <div class="books-content">
+                        <div class="books-grid" id="booksGrid">
+                            <!-- Карточки книг -->
+                        </div>
+                        <button class="load-more" id="loadMore">LOAD MORE</button>
+                    </div>                    
+                </div>
+            </section>
+        </main>
+    </div>    
+</body>
+</html>
